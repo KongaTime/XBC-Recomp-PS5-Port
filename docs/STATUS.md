@@ -6,7 +6,7 @@
 
 **Experimental.** Testing has been performed on the development PS5. Full-campaign coverage and compatibility across firmware/loader combinations remain outstanding.
 
-The repository is a documentation landing page at present. No binary release, ZIP, game files, keys or private source inputs have been uploaded.
+The [V1.0 release](https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.0) provides an installable PS5 ZIP. Setup requires game files and keys from your own copy.
 
 ## Verified locally
 
@@ -31,7 +31,7 @@ The repository is a documentation landing page at present. No binary release, ZI
 - Native Exit produced a teardown SIGSYS diagnostic during testing. The process closed and saved settings survived relaunch, but clean shutdown still needs investigation.
 - The new touchpad Select/Minus mapping needs a dedicated physical-controller check after relaunch.
 
-## Work needed before an installable public release
+## Remaining development work
 
 ### Game translation distribution
 
@@ -41,7 +41,7 @@ The original Monado contribution rules exclude generated game code from its repo
 
 ### Fonts and build dependencies
 
-The private build uses Segoe UI font copies from the developer's Windows installation. These need replacement with fonts intended for redistribution.
+The V1.0 ZIP bundles Segoe UI Regular and Bold. Replacing them with redistributable fonts is pending.
 
 The PS5 build also references local dependency trees, generated includes and toolchain paths. A clean-machine build route, pinned dependency versions and complete dependency notices are still needed.
 

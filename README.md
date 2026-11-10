@@ -4,7 +4,9 @@
 
 Maintained by [KongaTime](https://github.com/KongaTime).
 
-> **Status: experimental, in development.** Native gameplay has been tested on a PS5. This repository currently contains the project overview and documentation. No installable build, ZIP, or release binary is published here.
+> **V1.0 is available.** Native gameplay and first-time preparation were tested on the development PS5. Full campaign and wider firmware compatibility testing are still pending.
+
+**[Download XBC.Recomp.V1.0.zip from GitHub Releases](https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.0)**
 
 [Setup guide](docs/SETUP.md) · [Controls & graphics](docs/CONTROLS-AND-GRAPHICS.md) · [Status & limitations](docs/STATUS.md) · [Credits](docs/CREDITS.md)
 
@@ -29,13 +31,13 @@ Maintained by [KongaTime](https://github.com/KongaTime).
 | Saving and loading | Confirmed by the tester |
 | Launcher graphics settings | Save, reload, cancel and defaults tested |
 | Full campaign | Not yet verified |
-| Public installable download | Not available yet |
+| Public installable download | [V1.0 PS5 ZIP](https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.0) |
 
 The 60 FPS figure describes the tested opening battle, not a guarantee for every area. Shader compilation can cause stutter. Higher rendering resolution uses the original game textures; this is not an HD texture pack.
 
 ## What players will need
 
-Once an installable build is available:
+To install V1.0:
 
 - A PS5 setup capable of running native homebrew. Development testing used ShadowMount; a firmware and loader compatibility matrix has not yet been established.
 - Their own base-game NSP, the supported **2.0.0 update NSP**, and dumped key files.
@@ -44,11 +46,11 @@ Once an installable build is available:
 
 See the [setup guide](docs/SETUP.md) for file names, folder layout and preparation steps. Uncompressed NSP/PFS0 inputs are supported; XCI, NSZ and XCZ are not currently supported.
 
-## Before a public binary release
+## Known limitations
 
 The tested local executable includes generated game code. The current preparation step extracts and merges the supplied game files; it does not generate the executable's translation. A user-side generation/build or module workflow remains to be implemented for a release that excludes generated game code.
 
-Other remaining work includes replacing the private Windows font copies, making the build reproducible outside the development machine, and investigating a native Exit teardown error. See [status and limitations](docs/STATUS.md).
+Remaining work includes replacing the bundled Segoe UI fonts, making the build reproducible outside the development machine, and investigating a native Exit teardown error. See [status and limitations](docs/STATUS.md).
 
 ## Reporting problems
 

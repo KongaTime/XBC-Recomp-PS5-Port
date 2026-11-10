@@ -2,7 +2,7 @@
 
 [Back to the project](../README.md)
 
-These instructions describe the tested local build. **There is currently no installable public download in this repository.** They are provided so players can understand the intended setup.
+Download `XBC.Recomp.V1.0.zip` from the [V1.0 release](https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.0). Extract it to get the `PPSA99426` title folder.
 
 ## Requirements
 
@@ -16,7 +16,7 @@ The current importer accepts uncompressed NSP/PFS0 files. Renaming an XCI or com
 
 ## Installation layout
 
-When a complete build is available, its title folder belongs at:
+Copy the extracted title folder to `/data/homebrew/` so the layout is:
 
 ```text
 /data/homebrew/PPSA99426/

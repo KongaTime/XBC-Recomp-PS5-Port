@@ -26,7 +26,7 @@ Platform, SDL/input adapters and context-switch integration were adapted from th
 - hactool by SciresM and mbedTLS.
 - stb_image.
 
-These projects retain their respective licenses. This documentation page does not distribute their binaries. A future source or binary release must preserve the applicable notices and provide the corresponding build materials where required.
+These projects retain their respective licenses. See the [release page](https://github.com/KongaTime/XBC-Recomp-PS5-Port/releases/tag/V1.0) for the V1.0 package and [status notes](STATUS.md) for remaining build and distribution work.
 
 The PlayStation button prompts in the tested port are generated procedurally over the user's game textures; no third-party button icon pack is bundled.
 
